@@ -8,6 +8,7 @@ Application used for the series: [SauceDemo](https://www.saucedemo.com), a publi
 |---|---|---|
 | 1 | MCP Driven Test Generation | [Prompt](prompts/assignment-01.md) · [Test](tests/assignment01-checkout.spec.ts) · [Locators and result](notes/assignment-01.md) |
 | 2 | Page Object Model Refactor | [Prompt](prompts/assignment-02.md) · [Test](tests/assignment02-checkout-pom.spec.ts) · [Page Objects](tests/pages) · [Skill](.claude/skills/playwright-pom/SKILL.md) |
+| 3 | Codegen Compared With MCP | [Prompt](prompts/assignment-03.md) · [Raw recording](recordings/assignment03-codegen-raw.ts) · [Test](tests/assignment03-codegen-pom.spec.ts) · [Page Objects](tests/pages/codegen) · [Comparison](notes/assignment-03.md) |
 
 ## Setup
 
