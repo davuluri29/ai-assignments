@@ -7,6 +7,7 @@ Application used for the series: [SauceDemo](https://www.saucedemo.com), a publi
 | # | Assignment | Files |
 |---|---|---|
 | 1 | MCP Driven Test Generation | [Prompt](prompts/assignment-01.md) · [Test](tests/assignment01-checkout.spec.ts) · [Locators and result](notes/assignment-01.md) |
+| 2 | Page Object Model Refactor | [Prompt](prompts/assignment-02.md) · [Test](tests/assignment02-checkout-pom.spec.ts) · [Page Objects](tests/pages) · [Skill](.claude/skills/playwright-pom/SKILL.md) |
 
 ## Setup
 
